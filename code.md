@@ -26,7 +26,7 @@
   </section>
 
   <footer>
-    <p>EcoAware &copy; 2025 | Created by Leone Kipkemboi</p>
+    <p>EcoAware &copy; 2026 | Created by Leone Kipkemboi</p>
   </footer>
 </body>
 </html>
@@ -58,7 +58,7 @@
   </section>
 
   <footer>
-    <p>EcoAware &copy; 2025 | Created by Leone Kipkemboi</p>
+    <p>EcoAware &copy; 2026 | Created by Leone Kipkemboi</p>
   </footer>
 </body>
 </html>
@@ -94,7 +94,7 @@
   </section>
 
   <footer>
-    <p>EcoAware &copy; 2025 | Created by Leone Kipkemboi</p>
+    <p>EcoAware &copy; 2026 | Created by Leone Kipkemboi</p>
   </footer>
 </body>
 </html>
@@ -128,7 +128,7 @@
   </section>
 
   <footer>
-    <p>EcoAware &copy; 2025 | Created by Leone Kipkemboi</p>
+    <p>EcoAware &copy; 2026 | Created by Leone Kipkemboi</p>
   </footer>
 </body>
 </html>
